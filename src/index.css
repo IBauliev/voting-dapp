@@ -1,0 +1,57 @@
+:root {
+  color-scheme: dark;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg: #070b16;
+  --card: rgba(20, 27, 51, 0.82);
+  --card-solid: #141b33;
+  --border: rgba(124, 92, 255, 0.18);
+  --text: #e9edff;
+  --muted: #98a2c8;
+  --accent: #7c5cff;
+  --accent-2: #38bdf8;
+  --success: #34d399;
+  --error: #fb7185;
+  --warn: #fbbf24;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 0%, rgba(124, 92, 255, 0.22), transparent 34rem),
+    radial-gradient(circle at 85% 10%, rgba(56, 189, 248, 0.16), transparent 30rem),
+    var(--bg);
+  color: var(--text);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--accent-2);
+}
+
+code {
+  font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  font-size: 0.92em;
+}
